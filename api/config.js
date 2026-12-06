@@ -28,7 +28,7 @@ module.exports = (req, res) => {
         try {
             const newConfig = typeof req.body === 'string' ? JSON.parse(req.body) : req.body;
             fs.writeFileSync(configPath, JSON.stringify(newConfig, null, 2), 'utf-8');
-            const jsContent = '// Master Contacts Configuration for AngelsForMen\nwindow.SITE_CONTACTS_CONFIG = ' +
+            const jsContent = '// Master Contacts Configuration for Girls.AngelsForMen\nwindow.SITE_CONTACTS_CONFIG = ' +
                 JSON.stringify(newConfig, null, 2) + ';\n';
             fs.writeFileSync(jsPath, jsContent, 'utf-8');
             fs.writeFileSync(publicJsPath, jsContent, 'utf-8');

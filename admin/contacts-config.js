@@ -1,5 +1,5 @@
-// Master Contacts Configuration for AngelsForMen
-// Generated and managed via AngelsForMen Admin Panel
+// Master Contacts Configuration for Girls.AngelsForMen
+// Generated and managed via Girls.AngelsForMen Admin Panel
 window.SITE_CONTACTS_CONFIG = {
   "master": {
     "call": "+919876543210",

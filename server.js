@@ -1,5 +1,5 @@
 /**
- * AngelsForMen - Lightweight Server & Flat-File API
+ * Girls.AngelsForMen - Lightweight Server & Flat-File API
  * Zero-dependency Node.js server. Run with: node server.js
  */
 const http = require('http');
@@ -68,7 +68,7 @@ const server = http.createServer((req, res) => {
             try {
                 const parsedConfig = JSON.parse(body);
                 fs.writeFileSync(CONFIG_FILE, JSON.stringify(parsedConfig, null, 2) + '\n', 'utf-8');
-                const jsContent = '// Master Contacts Configuration for AngelsForMen\nwindow.SITE_CONTACTS_CONFIG = ' +
+                const jsContent = '// Master Contacts Configuration for Girls.AngelsForMen\nwindow.SITE_CONTACTS_CONFIG = ' +
                     JSON.stringify(parsedConfig, null, 2) + ';\n';
                 fs.writeFileSync(CONFIG_JS_FILE, jsContent, 'utf-8');
                 fs.writeFileSync(CONFIG_PUBLIC_JS, jsContent, 'utf-8');
@@ -224,6 +224,6 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, () => {
-    console.log(`AngelsForMen running at http://localhost:${PORT}`);
+    console.log(`Girls.AngelsForMen running at http://localhost:${PORT}`);
     console.log(`Secret Admin Access: http://localhost:${PORT}/admin!`);
 });

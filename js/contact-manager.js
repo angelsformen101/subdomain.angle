@@ -1,5 +1,5 @@
 /**
- * AngelsForMen - Universal Contact Variable & Click Tracking Manager
+ * Girls.AngelsForMen - Universal Contact Variable & Click Tracking Manager
  * Manages dynamic Call/WhatsApp numbers per page, floating action buttons, and duration click tracking.
  */
 (function () {
@@ -9,7 +9,7 @@
 
     const STORAGE_KEY_CONFIG = 'afm_contacts_config';
     const STORAGE_KEY_CLICKS = 'afm_clicks_data';
-    const SITE_NAME = 'AngelsForMen';
+    const SITE_NAME = 'Girls.AngelsForMen';
 
     // Normalize current page route
     function getNormalizedRoute() {

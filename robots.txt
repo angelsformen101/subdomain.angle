@@ -1,5 +1,5 @@
 # ==============================================================================
-# Robots.txt for AngelsForMen (https://angelsformen.com)
+# Robots.txt for Girls.AngelsForMen (https://girls.angelsformen.com)
 # Highly Optimized for Search Engine Crawlers, Image Indexing & AI Search Bots
 # ==============================================================================
 
@@ -227,4 +227,4 @@ Disallow: /admin/
 Disallow: /api/
 
 # Sitemap Directives
-Sitemap: https://angelsformen.com/sitemap.xml
+Sitemap: https://girls.angelsformen.com/sitemap.xml
