@@ -664,6 +664,51 @@
   }
 }
 
+
+/* MOBILE-RESPONSIVE-FIX-START */
+
+        /* --- Responsive Safety & Word-Wrap Hardening Across Mobile Viewports --- */
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+        html, body {
+            max-width: 100%;
+            overflow-x: clip !important;
+        }
+        h1, h2, h3, h4, h5, p, a, li, span {
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 0.85rem 14px !important;
+            }
+            .logo {
+                font-size: 1.08rem !important;
+                gap: 8px !important;
+            }
+            .logo-img {
+                height: 34px !important;
+            }
+            .main-container, .container {
+                padding-left: 14px !important;
+                padding-right: 14px !important;
+            }
+            .glass-card, .form-card {
+                padding: 1.25rem 1rem !important;
+            }
+            .page-hero h1, .post-ad-hero h1 {
+                font-size: 1.65rem !important;
+                line-height: 1.28 !important;
+            }
+            h2 {
+                font-size: 1.3rem !important;
+                line-height: 1.3 !important;
+            }
+        }
+
+/* MOBILE-RESPONSIVE-FIX-END */
 </style>
 </head>
 <body>

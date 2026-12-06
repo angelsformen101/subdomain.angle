@@ -298,6 +298,52 @@
   }
 }
 
+
+/* MOBILE-RESPONSIVE-FIX-START */
+
+        /* --- Responsive Safety & Word-Wrap Hardening Across Mobile Viewports --- */
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+        html, body {
+            max-width: 100%;
+            overflow-x: clip !important;
+        }
+        h1, h2, h3, h4, h5, p, a, li, span {
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        body {
+            padding: 0 !important;
+            justify-content: flex-start !important;
+        }
+        .adult-warning-bar {
+            width: 100% !important;
+            flex-shrink: 0;
+        }
+        .content-wrap {
+            width: 100% !important;
+            max-width: 540px;
+            padding: 40px 18px !important;
+            margin: auto 0;
+        }
+        @media (max-width: 480px) {
+            .logo-text {
+                font-size: 1.2rem !important;
+            }
+            .logo-img {
+                height: 36px !important;
+            }
+            .error-code {
+                font-size: 4.2rem !important;
+            }
+            h1 {
+                font-size: 1.4rem !important;
+            }
+        }
+
+/* MOBILE-RESPONSIVE-FIX-END */
 </style>
 <!-- Anti-Copy, Anti-Screenshot & Content Protection Styles -->
 <style id="page-protection-css">
