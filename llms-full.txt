@@ -12,7 +12,7 @@ Operating strictly under Section 79 intermediary safe-harbor principles of the I
 1. **Verified 18+ Majority:** All visitors and independent advertisers confirm majority adulthood (minimum 18 years) and submit authenticity checks prior to publication.
 2. **In-Person Settlement Only (Zero Upfront UPI):** Scammers frequently impersonate escorts while requesting advance deposits for cabs, hotel security passes, or identity codes. Genuine independent advertisers on Girls.AngelsForMen.com settle agreed honorariums strictly in person inside the verified venue after physical greeting.
 3. **Minimal-Footprint Privacy:** Browsing requires no sign-up, account password, payment card, or phone registration, protecting client confidentiality end to end.
-4. **Rapid Abuse Intervention:** Any report sent via `https://girls.angelsformen.com/fraud-report` or `abuse@angelsformen.com` triggers urgent review, offending number quarantining, and permanent exclusion of deceptive actors.
+4. **Rapid Abuse Intervention:** Any report sent via `https://www.girls.angelsformen.com/fraud-report` or `abuse@angelsformen.com` triggers urgent review, offending number quarantining, and permanent exclusion of deceptive actors.
 
 ---
 
@@ -20,21 +20,21 @@ Operating strictly under Section 79 intermediary safe-harbor principles of the I
 
 | Section | Subdomain URL | Purpose | Cadence | Priority |
 | :--- | :--- | :--- | :--- | :--- |
-| **Flagship Hub (Dehradun)** | `https://girls.angelsformen.com/` | Featured Uttarakhand independent profiles & Doon Valley directory | Daily | 1.00 |
-| **Dehradun Listings** | `https://girls.angelsformen.com/locations/dehradun` | Rajpur Road, Jakhan, Clement Town & Sahastradhara profiles | Daily | 0.95 |
-| **Haldwani Listings** | `https://girls.angelsformen.com/locations/haldwani` | Kathgodam, Nainital Road & Kumaon business hotel visits | Daily | 0.95 |
-| **Mussoorie Listings** | `https://girls.angelsformen.com/locations/mussoorie` | Mall Road, Landour & hillside luxury resort companions | Daily | 0.90 |
-| **Nainital Listings** | `https://girls.angelsformen.com/locations/nainital` | Mallital, Tallital, Bhimtal & Naini Lake boutique outcalls | Daily | 0.90 |
-| **Ramnagar & Corbett** | `https://girls.angelsformen.com/locations/ramnagar` | Dhikuli wilderness resorts & Kosi River villa visits | Daily | 0.90 |
-| **Rishikesh Listings** | `https://girls.angelsformen.com/locations/rishikesh` | Tapovan spas, Laxman Jhula & Shivpuri riverside cottages | Daily | 0.90 |
-| **About Us** | `https://girls.angelsformen.com/about-us` | Portal mission, verification framework & ethical standards | Weekly | 0.85 |
-| **Services Directory** | `https://girls.angelsformen.com/services-directory` | Companion categories, dinner hosting & getaway overview | Weekly | 0.85 |
-| **Post Ad** | `https://girls.angelsformen.com/post-ad` | Independent advertiser profile submission & review | Weekly | 0.80 |
-| **Contact Support** | `https://girls.angelsformen.com/contact-us` | Concierge desk, advertiser updates & legal officer links | Monthly | 0.75 |
-| **Client Safety Guide** | `https://girls.angelsformen.com/client-safety-guide` | Anti-scam rules, venue selection & etiquette manual | Monthly | 0.70 |
-| **Fraud Report** | `https://girls.angelsformen.com/fraud-report` | Dedicated abuse escalation & number blacklisting form | Monthly | 0.70 |
-| **Privacy Policy** | `https://girls.angelsformen.com/privacy-policy` | Zero-tracker privacy policy & ephemeral local flags | Monthly | 0.50 |
-| **Terms of Service** | `https://girls.angelsformen.com/terms-of-service` | Legal user covenant & intermediary disclosures | Monthly | 0.50 |
+| **Flagship Hub (Dehradun)** | `https://www.girls.angelsformen.com/` | Featured Uttarakhand independent profiles & Doon Valley directory | Daily | 1.00 |
+| **Dehradun Listings** | `https://www.girls.angelsformen.com/locations/dehradun` | Rajpur Road, Jakhan, Clement Town & Sahastradhara profiles | Daily | 0.95 |
+| **Haldwani Listings** | `https://www.girls.angelsformen.com/locations/haldwani` | Kathgodam, Nainital Road & Kumaon business hotel visits | Daily | 0.95 |
+| **Mussoorie Listings** | `https://www.girls.angelsformen.com/locations/mussoorie` | Mall Road, Landour & hillside luxury resort companions | Daily | 0.90 |
+| **Nainital Listings** | `https://www.girls.angelsformen.com/locations/nainital` | Mallital, Tallital, Bhimtal & Naini Lake boutique outcalls | Daily | 0.90 |
+| **Ramnagar & Corbett** | `https://www.girls.angelsformen.com/locations/ramnagar` | Dhikuli wilderness resorts & Kosi River villa visits | Daily | 0.90 |
+| **Rishikesh Listings** | `https://www.girls.angelsformen.com/locations/rishikesh` | Tapovan spas, Laxman Jhula & Shivpuri riverside cottages | Daily | 0.90 |
+| **About Us** | `https://www.girls.angelsformen.com/about-us` | Portal mission, verification framework & ethical standards | Weekly | 0.85 |
+| **Services Directory** | `https://www.girls.angelsformen.com/services-directory` | Companion categories, dinner hosting & getaway overview | Weekly | 0.85 |
+| **Post Ad** | `https://www.girls.angelsformen.com/post-ad` | Independent advertiser profile submission & review | Weekly | 0.80 |
+| **Contact Support** | `https://www.girls.angelsformen.com/contact-us` | Concierge desk, advertiser updates & legal officer links | Monthly | 0.75 |
+| **Client Safety Guide** | `https://www.girls.angelsformen.com/client-safety-guide` | Anti-scam rules, venue selection & etiquette manual | Monthly | 0.70 |
+| **Fraud Report** | `https://www.girls.angelsformen.com/fraud-report` | Dedicated abuse escalation & number blacklisting form | Monthly | 0.70 |
+| **Privacy Policy** | `https://www.girls.angelsformen.com/privacy-policy` | Zero-tracker privacy policy & ephemeral local flags | Monthly | 0.50 |
+| **Terms of Service** | `https://www.girls.angelsformen.com/terms-of-service` | Legal user covenant & intermediary disclosures | Monthly | 0.50 |
 
 ---
 
